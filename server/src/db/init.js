@@ -2,7 +2,7 @@
 
 const path = require('path');
 const { Pool } = require('pg');
-const { default: runner } = require('node-pg-migrate');
+const { runner } = require('node-pg-migrate');
 
 async function migrate() {
   if (!process.env.DATABASE_URL) {
@@ -82,3 +82,4 @@ if (require.main === module) {
       process.exit(1);
     });
 }
+
