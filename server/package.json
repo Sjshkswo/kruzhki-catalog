@@ -21,7 +21,7 @@
     "express-async-errors": "^3.1.1",
     "jsonwebtoken": "^9.0.2",
     "node-pg-migrate": "^7.9.1",
-    "nodemailer": "^6.9.14",
+    "nodemailer": "^10.6.2",
     "pg": "^8.12.0"
   }
 }
