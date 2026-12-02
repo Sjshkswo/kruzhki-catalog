@@ -8,7 +8,7 @@
 
 ## Что нужно установить
 
-- Node.js 18+ (https://nodejs.org)
+-  Node.js 22 (https://nodejs.org)
 - PostgreSQL 14+ (https://www.postgresql.org/download/)
 
 ## Запуск
